@@ -1,0 +1,17 @@
+{
+  "name": "stellar-lend-root",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "test": "npm test -w backend && npm test -w frontend",
+    "test:contracts": "cd contracts && cargo test",
+    "build:contracts": "cd contracts && cargo build --target wasm32-unknown-unknown --release"
+  }
+}
