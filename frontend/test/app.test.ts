@@ -36,3 +36,4 @@ describe('Stellar Lend Frontend Formatters & Calculations', () => {
     expect(formatNumber(45.123, 2)).toBe('45.12');
   });
 });
+

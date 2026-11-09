@@ -40,3 +40,4 @@ healthRouter.get('/auth/demo-profiles', (_req: Request, res: Response) => {
     profiles: DEMO_PROFILES,
   });
 });
+

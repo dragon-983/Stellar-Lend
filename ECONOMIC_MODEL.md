@@ -92,3 +92,4 @@ Stellar Lend caps the maximum proportion of debt that can be liquidated in a sin
 ### Scenario B: Bank Run / Liquidity Drain
 - When utilization reaches $98\%$, borrow rates jump to $77\%+$.
 - High supply APYs ($30\%-60\%$) attract external arbitrageurs and liquidity providers to deposit fresh capital, restoring withdrawal capacity for depositors.
+

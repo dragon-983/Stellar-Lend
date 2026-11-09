@@ -82,3 +82,4 @@ export class StellarLendIndexer {
 }
 
 export const indexer = new StellarLendIndexer();
+

@@ -175,3 +175,4 @@ pub enum DataKey {
 ```
 
 Instance storage entries are persistent and their lifetime is extended using Soroban's `extend_ttl` mechanism to guarantee permanent availability.
+

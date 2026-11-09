@@ -127,3 +127,4 @@ export const CollateralView: React.FC<CollateralViewProps> = ({
     </div>
   );
 };
+

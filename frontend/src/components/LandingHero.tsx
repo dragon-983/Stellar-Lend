@@ -104,3 +104,4 @@ export const LandingHero: React.FC<LandingHeroProps> = ({
     </div>
   );
 };
+

@@ -73,3 +73,4 @@ flowchart TD
 
 1. **Circuit Breakers**: Admin or emergency operator can trigger `set_paused(true)` to freeze non-repayment state changes.
 2. **Kinked Interest Jump**: If liquidity drops below $20\%$, borrow interest rates surge up to $150\%$ APR, penalizing borrowers and encouraging suppliers to deposit new cash.
+

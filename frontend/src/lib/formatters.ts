@@ -29,3 +29,4 @@ export function formatPercent(rate: number | string | null | undefined, decimals
   const val = Number(rate);
   return `${val.toFixed(decimals)}%`;
 }
+

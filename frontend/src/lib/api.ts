@@ -246,3 +246,4 @@ export async function getProtocolEvents(params?: { type?: string; actor?: string
   const res = await fetch(`${API_BASE}/events?${query}`);
   return res.json();
 }
+

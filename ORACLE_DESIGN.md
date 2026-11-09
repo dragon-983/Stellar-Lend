@@ -98,3 +98,4 @@ For production deployment, the oracle aggregator combines medianized feeds from:
 For local development and unit testing, Stellar Lend provides `contracts/mock-oracle`:
 - Allows arbitrary price manipulation by admin or test harness: `mock_oracle.set_price(symbol, price, timestamp)`.
 - Used in integration tests to simulate severe market volatility and trigger liquidations deterministically.
+

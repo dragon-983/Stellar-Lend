@@ -130,3 +130,4 @@ marketsRouter.get('/:asset', async (req: Request, res: Response) => {
     res.status(500).json({ error: 'Failed to fetch market detail' });
   }
 });
+

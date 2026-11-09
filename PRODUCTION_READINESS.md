@@ -91,3 +91,4 @@ flowchart LR
 1. **Stellar Classic Trustlines**: Users interacting with native Classic Stellar tokens must ensure trustlines exist on their Stellar accounts before receiving withdrawn or borrowed tokens.
 2. **Oracle Update Latency**: In extreme flash crashes where asset prices drop $>30\%$ within a single 5-second ledger, liquidation bots may experience brief transaction collision until the transaction fee prioritizes the winning batch.
 3. **Cross-Reserve Liquidation**: Current contract iteration liquidates debt in the borrowed asset and seizes the selected collateral asset directly; multi-collateral partial liquidation requires sequential calls.
+

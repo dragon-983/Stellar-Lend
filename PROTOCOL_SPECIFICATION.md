@@ -158,3 +158,4 @@ Where:
 - $\Delta A_i$: Underlying token amount deposited or withdrawn.
 - $\Delta S_i$: Protocol share tokens minted or burned.
 - $S_{total,i}$: Total protocol shares outstanding for reserve $i$.
+

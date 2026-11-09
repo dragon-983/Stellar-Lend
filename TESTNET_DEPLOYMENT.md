@@ -177,3 +177,4 @@ Verify on Stellar Expert Testnet Explorer:
 2. Inspect contract bytecode SHA256 hash.
 3. Review invocation records for `initialize` and `init_reserve`.
 4. Monitor live emitted events under the contract event log.
+

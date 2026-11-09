@@ -51,3 +51,4 @@ impl MockOracleContract {
         env.storage().instance().get(&OracleDataKey::Decimals).unwrap_or(7)
     }
 }
+

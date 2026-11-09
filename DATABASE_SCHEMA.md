@@ -136,3 +136,4 @@ The `protocol_events` table enforces an append-only architecture:
 REVOKE UPDATE, DELETE ON protocol_events FROM PUBLIC;
 ```
 All state transitions recorded by the indexer are cryptographically tied to verified Stellar ledger sequence numbers and transaction hashes.
+

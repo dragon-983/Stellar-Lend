@@ -193,3 +193,4 @@ export const LiquidationView: React.FC<LiquidationViewProps> = ({
     </div>
   );
 };
+

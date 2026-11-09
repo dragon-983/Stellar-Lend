@@ -271,3 +271,4 @@ export const MarketsView: React.FC<MarketsViewProps> = ({
     </div>
   );
 };
+

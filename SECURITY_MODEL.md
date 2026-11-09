@@ -113,3 +113,4 @@ To protect the solvency of the protocol against dust and rounding exploitation:
 ### 4.4 Flash Loan Protection
 - Users cannot borrow against newly unconfirmed or flash-deposited collateral within the same re-entrant context without satisfying the protocol's strict collateralization checks.
 - Liquidation bonuses and close factors are capped (max 50% close factor, max 10% bonus) to prevent flash-liquidation draining.
+
