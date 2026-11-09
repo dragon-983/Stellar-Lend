@@ -7,11 +7,15 @@
     "backend",
     "frontend"
   ],
+  "dependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2"
+  },
   "scripts": {
-    "dev": "node scripts/dev.js",
-    "build": "npm run build -w backend && npm run build -w frontend",
+    "dev": "node init && node scripts/dev.js",
+    "build": "node init && npm run build -w backend && npm run build -w frontend",
     "test": "npm test -w backend && npm test -w frontend",
     "test:contracts": "cd contracts && cargo test",
-    "build:contracts": "cd contracts && cargo build --target wasm32-unknown-unknown --release"
+    "build:contracts": "node init && cd contracts && cargo build --target wasm32-unknown-unknown --release"
   }
 }

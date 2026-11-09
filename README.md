@@ -1,9 +1,5 @@
 # Stellar Lend — Decentralized Lending Protocol on Stellar
 
-<div align="center">
-  <h3>Institutional-Grade Non-Custodial Lending and Borrowing Infrastructure</h3>
-  <p><strong>Powered by Soroban Smart Contracts on the Stellar Network</strong></p>
-</div>
 
 ---
 
